@@ -32,7 +32,7 @@ tasks.named<Test>("test") {
 
 dependencyManagement {
     imports {
-        mavenBom("org.springframework.boot:spring-boot-dependencies:4.2.0") {
+        mavenBom("org.springframework.boot:spring-boot-dependencies:4.2.1") {
             // keep the kotlin gradle plugin version, otherwise the boot bom also applies to the kotlin compiler and ktlint classpaths
             bomProperty("kotlin.version", "2.2.21")
         }
@@ -42,7 +42,7 @@ dependencyManagement {
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-batch-jdbc")
     implementation(project(":spring-boot-starter-batch-plus-kotlin"))
-    implementation("io.projectreactor:reactor-core:3.9.0")
+    implementation("io.projectreactor:reactor-core:3.9.1")
     runtimeOnly("com.h2database:h2:2.5.252")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
