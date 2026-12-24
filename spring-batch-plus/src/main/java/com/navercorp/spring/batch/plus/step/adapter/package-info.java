@@ -17,7 +17,7 @@
  */
 
 /**
- * An extensions for spring batch step adapter concerns.
+ * An extension for spring batch step adapter concerns.
  */
 @NullMarked
 package com.navercorp.spring.batch.plus.step.adapter;

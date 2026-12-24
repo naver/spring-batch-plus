@@ -158,10 +158,10 @@ class TaskletStepBuilderDsl internal constructor(
         // see org.springframework.batch.core.step.builder.AbstractTaskletStepBuilder.build
         if (this.stepOperationsSet) {
             check(!this.taskExecutorSet) {
-                "taskExecutor is redundant when stepOperation is set."
+                "taskExecutor is redundant when stepOperations is set."
             }
             check(!this.exceptionHandlerSet) {
-                "exceptionHandler is redundant when stepOperation is set."
+                "exceptionHandler is redundant when stepOperations is set."
             }
         }
 

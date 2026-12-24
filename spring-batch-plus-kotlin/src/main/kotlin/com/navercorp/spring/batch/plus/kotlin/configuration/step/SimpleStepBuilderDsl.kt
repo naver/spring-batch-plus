@@ -239,10 +239,10 @@ class SimpleStepBuilderDsl<I : Any, O : Any> internal constructor(
     internal fun build(): Step {
         if (this.stepOperationsSet) {
             check(!this.taskExecutorSet) {
-                "taskExecutor is redundant when stepOperation is set."
+                "taskExecutor is redundant when stepOperations is set."
             }
             check(!this.exceptionHandlerSet) {
-                "exceptionHandler is redundant when stepOperation is set."
+                "exceptionHandler is redundant when stepOperations is set."
             }
         }
 
