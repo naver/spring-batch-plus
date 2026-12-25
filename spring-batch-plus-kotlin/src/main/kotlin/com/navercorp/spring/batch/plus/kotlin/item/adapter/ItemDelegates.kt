@@ -29,28 +29,28 @@ import org.springframework.batch.infrastructure.item.ItemStreamReader
 import org.springframework.batch.infrastructure.item.ItemStreamWriter
 
 /**
- * An extensions to invoke [AdapterFactory.itemStreamReader].
+ * An extension to invoke [AdapterFactory.itemStreamReader].
  */
 @Deprecated(
-    message = "Uses ItemStreamFluxReaderDelegate instead",
+    message = "Use ItemStreamFluxReaderDelegate instead",
     replaceWith = ReplaceWith(""),
 )
 fun <T : Any> ItemStreamReaderDelegate<T>.asItemStreamReader(): ItemStreamReader<T> = AdapterFactory.itemStreamReader(this)
 
 /**
- * An extensions to invoke [AdapterFactory.itemProcessor].
+ * An extension to invoke [AdapterFactory.itemProcessor].
  */
 @Deprecated(
-    message = "Uses com.navercorp.spring.batch.plus.step.adapter.ItemProcessorDelegate instead",
+    message = "Use com.navercorp.spring.batch.plus.step.adapter.ItemProcessorDelegate instead",
     replaceWith = ReplaceWith(""),
 )
 fun <I : Any, O : Any> ItemProcessorDelegate<I, O>.asItemProcessor(): ItemProcessor<I, O> = AdapterFactory.itemProcessor(this)
 
 /**
- * An extensions to invoke [AdapterFactory.itemStreamWriter].
+ * An extension to invoke [AdapterFactory.itemStreamWriter].
  */
 @Deprecated(
-    message = "Uses com.navercorp.spring.batch.plus.step.adapter.ItemStreamWriterDelegate instead",
+    message = "Use com.navercorp.spring.batch.plus.step.adapter.ItemStreamWriterDelegate instead",
     replaceWith =
         ReplaceWith(
             "AdapterFactory.itemStreamWriter(this)",
